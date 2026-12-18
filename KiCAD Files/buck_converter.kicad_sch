@@ -8176,7 +8176,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "470nF"
 			(at 96.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8211,7 +8211,7 @@
 				)
 			)
 		)
-		(property "Description" "CAPACITOR, 0805, 2.2UF, 10V, X7R; Capacitor Application:Standard; Dielectric Characteristic:X7R; Capacitance:2.2µF; Capacitance Tolerance:± 10%; Voltage Rating:10VDC; Capacitor Case Style:0805; Capacitor Mounting:SMD; Operating Temperature Range:-55°C to +125°C; SVHC:No SVHC (15-Dec-2010); Capacitor Dielectric Type:Multilayer Ceramic; No. of Pins:2; Operating Temperature Max:125°C; Operating Temperature Min:-55°C; Package / Case:0805; Temperature Coefficient:± 15%; Terminal Type:Surface Mount (SMD, SMT); Termination Type:SMD; Tolerance +:10%; Tolerance -:10%; Voltage Rating VDC:10V"
+		(property "Description" "470nF 6.3V 0402"
 			(at 96.52 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8656,7 +8656,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "470nF"
 			(at 96.52 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8691,7 +8691,7 @@
 				)
 			)
 		)
-		(property "Description" "CAPACITOR, 0805, 2.2UF, 10V, X7R; Capacitor Application:Standard; Dielectric Characteristic:X7R; Capacitance:2.2µF; Capacitance Tolerance:± 10%; Voltage Rating:10VDC; Capacitor Case Style:0805; Capacitor Mounting:SMD; Operating Temperature Range:-55°C to +125°C; SVHC:No SVHC (15-Dec-2010); Capacitor Dielectric Type:Multilayer Ceramic; No. of Pins:2; Operating Temperature Max:125°C; Operating Temperature Min:-55°C; Package / Case:0805; Temperature Coefficient:± 15%; Terminal Type:Surface Mount (SMD, SMT); Termination Type:SMD; Tolerance +:10%; Tolerance -:10%; Voltage Rating VDC:10V"
+		(property "Description" "470nF 6.3V 0402"
 			(at 96.52 139.7 0)
 			(hide yes)
 			(show_name no)

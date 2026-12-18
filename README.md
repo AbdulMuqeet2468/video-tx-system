@@ -3,6 +3,8 @@
 
 This project involves the design and development of a compact, low-power digital video transmission platform for UAV applications. Built as a stackable HAT for the **Radxa Zero 3W**, the board integrates power management and multiple connectivity interfaces to support wireless video transmission and Ethernet-connected IP cameras.
 
+<img width="721" height="444" alt="image (2)" src="https://github.com/user-attachments/assets/ba59820b-faf4-463e-b649-7517d65807ec" />
+
 The PCB has been fabricated and is currently undergoing hardware testing and validation.
 
 ## Key Features
